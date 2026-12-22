@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://magicproduct-spb.velvetycormorant16.chatgpt.site/sitemap.xml
